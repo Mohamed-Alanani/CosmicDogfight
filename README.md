@@ -39,4 +39,4 @@ To compile and run this project locally on your machine:
 
 ## 🎨 Credits
 *   **Game Assets:** Spaceship sprites and explosion sheets sourced from [OpenGameArt.org](https://opengameart.org/).
-*   **Developer:** [Your Name / Team Names Here]
+*   **Developer:** Mohammed Alanani
